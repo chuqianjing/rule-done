@@ -1,6 +1,6 @@
 argon2-cffi==23.1.0
 cryptography==46.0.6
-docxtpl==0.20.2
+docform==1.1.0
 pyqtdarktheme==2.1.0
 pyside6==6.11.0
 pyside6_addons==6.11.0

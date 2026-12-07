@@ -26,7 +26,7 @@ import re
 from docx import Document
 from docx.table import Table
 from docx.text.paragraph import Paragraph
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from src.application.data_manager import DataManager
 from src.persistence.review_table_fields import build_review_content_text
 from src.utils.file_path import get_runtime_exports_dir
